@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Billeterie - Anomal'Ink</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">🤘 Anomal'Ink</div>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="programme.html">Programme</a>
+                <a href="billetterie.html" aria-current="page">Billets</a>
+                <a href="partenaires.html">Partenaires</a>
+                <a href="infos.html">Infos</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <h1>Billetterie</h1>
+            <p>Un seul billet donne accès à la convention de tatouage et aux concerts.</p>
+        </div>
+
+        <section>
+            <div class="grid">
+                <div class="card center">
+                    <h3>Pass prévente</h3>
+                    <p>Tatouage + concerts, toute la journée</p>
+                    <div class="big">17 €</div>
+                    <p>20 € sur place le jour J</p>
+                    <p style="margin-top: 18px"><a id="buy" class="button off" href="#">Bientôt disponible</a></p>
+                </div>
+                <div class="card">
+                    <h3>Gratuit pour les moins de 12 ans</h3>
+                    <p>Pas de billet à acheter pour les enfants de moins de 12 ans.</p>
+                </div>
+            </div>
+            <p class="note">Paiement par carte, sécurisé par Stripe. Tu reçois un reçu par email : garde-le, il te sera demandé à l'entrée.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Anomal’Ink – Ex Voto × MFA × Gasoil Organ</p>
+    </footer>
+
+    <script>
+        const STRIPE_LINK = "";
+
+        const bouton = document.getElementById("buy");
+        if(STRIPE_LINK){
+            bouton.href = STRIPE_LINK;
+            bouton.classList.remove("off");
+            bouton.textContent = "Acheter ma place - 17 €";
+        }
+    </script>
+</body>
+
+</html>
