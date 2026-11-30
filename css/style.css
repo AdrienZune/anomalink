@@ -266,6 +266,21 @@ HOME CTA
     pointer-events: none;
 }
 
+.list{
+    margin: 0;
+    padding-left: 20px;
+    color: var(--muted);
+}
+
+.list li{
+    margin: 5px 0;
+}
+
+.note a,
+footer a{
+    color: var(--accent2);
+}
+
 /*============
 NOTES
 =============*/
