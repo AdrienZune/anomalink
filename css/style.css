@@ -62,9 +62,18 @@ nav{
 }
 
 .logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
     font-weight: bold;
     font-size: 1.2em;
     color: var(--accent);
+}
+
+.logo img{
+    height: 38px;
+    width: auto;
+    mix-blend-mode: screen;
 }
 
 .nav-links{
